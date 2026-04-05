@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>中转</title>
+<style>
+body {
+  text-align: center;
+  padding-top: 60px;
+  font-family: sans-serif;
+}
+
+/* 按钮基础样式 */
+.btn {
+  font-size: 18px;
+  font-weight: bold;
+  color: black;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+
+  /* ---------- 闪烁动画 ---------- */
+  animation: flash 1s infinite;
+}
+
+/* 七彩闪烁（要关闪烁就删掉这整段） */
+@keyframes flash {
+  0%  { background: red; }
+  20% { background: orange; }
+  40% { background: yellow; }
+  60% { background: lime; }
+  80% { background: blue; }
+  100%{ background: purple; }
+}
+
+/* 如果你想改成纯色（比如绿色），就用下面这个，替换上面的 .btn
+.btn {
+  font-size: 18px;
+  font-weight: bold;
+  color: black;
+  padding: 14px 30px;
+  background: green;  这里改颜色
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+*/
+</style>
+</head>
+
+<body>
+
+<h1>网站正在维护中,请每天过来查看,如果哪一天这里的按钮变成了绿色并且停止了闪动,说明网站维护完毕可以打开</h1>
+
+<a href="https://www.你要跳转的网址.com" target="_blank">
+  <button class="btn">点我跳转</button>
+</a>
+
+</body>
+</html>
